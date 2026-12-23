@@ -12,3 +12,6 @@ import './styles/reviews.css'
 ReactDOM.createRoot(document.getElementById('root')!).render(
   <React.StrictMode><BrowserRouter><App /></BrowserRouter></React.StrictMode>,
 )
+
+import './styles/back-to-top.css'
+

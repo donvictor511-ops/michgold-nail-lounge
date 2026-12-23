@@ -2,6 +2,7 @@ import { useEffect } from 'react'
 import { Navigate, Route, Routes, useLocation } from 'react-router-dom'
 import { AnimatePresence, MotionConfig, motion, useReducedMotion } from 'motion/react'
 import { Navbar, Footer, FloatingWhatsApp } from './components/Shared'
+import { BackToTop } from './components/BackToTop'
 import { Home, Services, Gallery, Academy, About, Contact } from './pages/Pages'
 
 const titles: Record<string, string> = {
@@ -24,7 +25,7 @@ export default function App() {
     <a className="skip-link" href="#main">Skip to content</a>
     <Navbar />
     <AnimatePresence mode="wait">
-      <motion.main id="main" key={location.pathname} initial={reduced ? false : { opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} transition={{ duration: 0.16 }}>
+      <motion.main id="main" tabIndex={-1} key={location.pathname} initial={reduced ? false : { opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} transition={{ duration: 0.16 }}>
         <Routes location={location}>
           <Route path="/" element={<Home />} /><Route path="/services" element={<Services />} />
           <Route path="/gallery" element={<Gallery />} /><Route path="/academy" element={<Academy />} />
@@ -33,6 +34,7 @@ export default function App() {
         </Routes>
       </motion.main>
     </AnimatePresence>
-    <Footer /><FloatingWhatsApp />
+    <Footer /><FloatingWhatsApp /><BackToTop />
   </MotionConfig>
 }
+
