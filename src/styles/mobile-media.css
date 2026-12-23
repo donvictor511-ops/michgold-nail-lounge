@@ -1,0 +1,237 @@
+.featured-video-section {
+  background: var(--cream);
+  border-top: 1px solid #dfd0c1;
+  border-bottom: 1px solid #dfd0c1;
+  padding: 65px 0;
+}
+
+.featured-video-grid {
+  display: grid;
+  grid-template-columns: 1fr minmax(220px, 330px);
+  align-items: center;
+  gap: clamp(30px, 8vw, 120px);
+}
+
+.featured-video-grid p:not(.eyebrow) {
+  max-width: 480px;
+  margin: 16px 0 22px;
+}
+
+.featured-video {
+  width: 100%;
+  aspect-ratio: 9 / 16;
+  object-fit: contain;
+  background: var(--ink);
+}
+
+.gallery-media {
+  position: relative;
+  overflow: hidden;
+}
+
+.gallery-section .gallery-grid {
+  columns: auto;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  align-items: start;
+  gap: 18px;
+}
+
+.gallery-section .gallery-grid .gallery-tile {
+  margin: 0;
+  min-width: 0;
+}
+
+.gallery-section .gallery-grid .gallery-tile img {
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+}
+
+.gallery-section .gallery-media .play-badge {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: grid;
+  place-items: center;
+  justify-content: center;
+  width: 46px;
+  height: 46px;
+  padding: 0;
+  border: 1px solid #ffffffbb;
+  border-radius: 50%;
+  background: #35242ab8;
+  color: white;
+}
+
+.gallery-section .gallery-tile-label {
+  align-items: center;
+  gap: 5px;
+}
+
+.lightbox {
+  padding: 52px 16px 16px;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.lightbox-content {
+  width: min(100%, 900px);
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.lightbox-stage {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  min-height: 0;
+}
+
+.lightbox .lightbox-stage img,
+.lightbox .lightbox-stage video {
+  width: auto;
+  max-width: 100%;
+  max-height: calc(100dvh - 145px);
+  object-fit: contain;
+}
+
+.lightbox-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  color: white;
+  width: 100%;
+  padding-top: 8px;
+}
+
+.lightbox-controls p {
+  text-align: center;
+  font-size: 14px;
+}
+
+.lightbox .lightbox-controls button,
+.lightbox .lightbox-close {
+  display: grid;
+  place-items: center;
+  min-width: 44px;
+  min-height: 44px;
+}
+
+@media (max-width: 1050px) {
+  .site-header .nav-inner {
+    grid-template-columns: 1fr auto;
+  }
+  .gallery-section .gallery-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .gallery-section .gallery-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+  .hero {
+    flex-direction: column;
+  }
+
+  .hero .hero-image {
+    order: -1;
+    height: 67vw;
+    min-height: 220px;
+    max-height: 360px;
+  }
+
+  .hero .hero-image--floral {
+    width: 100%;
+    height: min(82vw, 440px);
+    min-height: 240px;
+    max-height: 440px;
+  }
+
+  .hero .hero-image--floral img {
+    object-position: center 46%;
+  }
+
+  .hero-image img {
+    object-position: center 22%;
+  }
+
+  .hero .hero-copy {
+    padding: 28px 20px 32px;
+  }
+
+  .hero h1 {
+    font-size: clamp(50px, 13vw, 76px);
+  }
+
+  .hero-actions {
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+
+  .hero-actions .button {
+    width: 100%;
+    min-height: 48px;
+  }
+
+  .featured-video-section {
+    padding: 40px 0;
+  }
+
+  .featured-video-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .featured-video {
+    max-width: 310px;
+    justify-self: center;
+  }
+
+  .gallery-section .filters {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    padding: 2px 0 10px;
+    margin-bottom: 20px;
+    scrollbar-width: thin;
+  }
+
+  .gallery-section .filters button {
+    flex: 0 0 auto;
+    min-height: 44px;
+    padding: 8px 14px;
+  }
+
+  .gallery-section .gallery-tile-label svg {
+    display: none;
+  }
+
+  .lightbox .lightbox-close {
+    top: max(6px, env(safe-area-inset-top));
+    right: 8px;
+  }
+
+  .lightbox {
+    padding-bottom: max(12px, env(safe-area-inset-bottom));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .gallery-tile img {
+    transition: none;
+  }
+}
+.hero .hero-image--floral {
+  background: #e2d1c0;
+}
+
+.hero .hero-image--floral img {
+  object-fit: cover;
+  object-position: center 42%;
+}
+

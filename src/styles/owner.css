@@ -1,0 +1,53 @@
+.owner-section {
+  background: #eee1d4;
+  padding: clamp(42px, 6vw, 90px) 0;
+}
+
+.owner-layout {
+  max-width: 1120px;
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(32px, 7vw, 100px);
+}
+
+.owner-portrait {
+  margin: 0;
+  padding: 9px;
+  border: 1px solid var(--gold);
+  background: var(--cream);
+}
+
+.owner-portrait img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.owner-copy {
+  max-width: 480px;
+}
+
+.owner-copy h2 {
+  color: var(--wine);
+}
+
+.owner-copy p:not(.eyebrow) {
+  margin: 20px 0 24px;
+  color: #554b45;
+}
+
+@media (max-width: 700px) {
+  .owner-layout {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .owner-copy {
+    order: -1;
+  }
+
+  .owner-portrait {
+    max-width: 480px;
+  }
+}

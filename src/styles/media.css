@@ -1,0 +1,40 @@
+.hero-image img {
+  object-position: center 48%;
+}
+
+.image-caption span {
+  background: #35242ad9;
+  padding: 7px 10px;
+  text-shadow: none;
+}
+
+.showcase-note {
+  margin: -20px 0 20px;
+}
+
+.feature-photo small {
+  display: block;
+  margin-top: 8px;
+  color: #65584e;
+}
+
+.lightbox video {
+  max-width: 78vw;
+  max-height: 85vh;
+  background: #252020;
+}
+
+@media (max-width: 600px) {
+  .image-caption {
+    left: 12px;
+    right: 12px;
+    bottom: 12px;
+    font-size: 9px;
+  }
+  .lightbox {
+    gap: 2px;
+  }
+  .lightbox video {
+    max-width: 76vw;
+  }
+}
